@@ -56,7 +56,7 @@ Usage in Python:
 ```python
 from model import Kaho2Model
 
-model = Kaho2Model.from_pretrained("model.npz")
+model = Kaho2Model.from_pretrained("kaho2.npz")
 print(round(model(2026, 1), 2))  # 2027.0
 ```
 
