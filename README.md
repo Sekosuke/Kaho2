@@ -1,4 +1,4 @@
-# Kaho
+# Kaho2
 
 A **massive, state-of-the-art 2-parameter** addition model built with **JAX**.
 
@@ -9,7 +9,7 @@ A **massive, state-of-the-art 2-parameter** addition model built with **JAX**.
 ├── create_dataset.py   # Generates 10,000 random addition pairs and writes dataset.py
 ├── dataset.py          # Generated training dataset ([x1, x2] -> y)
 ├── train.py            # Trains the 2-parameter model with jax.value_and_grad and saves kaho2.npz
-└── model.py            # KahoModel inference wrapper
+└── model.py            # Kaho2Model inference wrapper
 ```
 
 ## Requirements
@@ -54,7 +54,7 @@ Output:
 Usage in Python:
 
 ```python
-from model import KahoModel
+from model import Kaho2Model
 
 model = KahoModel.from_pretrained("model.npz")
 print(round(model(2026, 1), 2))  # 2027.0

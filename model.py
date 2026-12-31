@@ -1,6 +1,6 @@
 import jax.numpy as jnp
 
-class KahoModel:
+class Kaho2Model:
     def __init__(self, w1, w2):
         self.w1 = w1
         self.w2 = w2
@@ -14,5 +14,5 @@ class KahoModel:
         return float(self.w1 * a + self.w2 * b)
 
 if __name__ == "__main__":
-    model = KahoModel.from_pretrained("kaho2.npz")
+    model = Kaho2Model.from_pretrained("kaho2.npz")
     print(round(model(2026, 1), 2))
