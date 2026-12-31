@@ -27,4 +27,4 @@ for i in range(epochs):
 
     print(f"{i+1}/{epochs}, loss: {loss_v}")
 print(w1, w2)
-jnp.savez("model.npz", w1=w1, w2=w2)
+jnp.savez("kanho2.npz", w1=w1, w2=w2)
